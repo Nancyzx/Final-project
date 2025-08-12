@@ -8,11 +8,20 @@ body{
   color:#ededed;
 }
 
+.light-mode{
+  background: #ededed;
+  color:#003F88;
+}
+
 .logo{
   padding:0.25em;
   width:100%;
-  background-color:#002d61;
+  background-color:#94c6ff;
   text-align:center;
+}
+.navbar {
+  margin: 0;
+  padding: 0;
 }
 
 ul {
@@ -44,4 +53,94 @@ li a:hover{
 }
 .card{
   background:#ffffff;
+}
+
+.color1{
+  width: 100px; 
+  height: 100px;  
+  background-color: #002d61; 
+  border: 2px solid blue; 
+  padding: 10px;
+  margin: 10px;
+  border-radius:20%;
+}
+
+.color2{
+  width: 100px; 
+  height: 100px;  
+  background-color:#003F88; 
+  border: 2px solid blue; 
+  padding: 10px;
+  margin: 10px;
+  border-radius:20%;
+}
+
+.color3{
+  width: 100px; 
+  height: 100px;  
+  background-color:#94c6ff; 
+  border: 2px solid blue; 
+  padding: 10px;
+  margin: 10px;
+  border-radius:20%;
+}
+
+.color4{
+  width: 100px; 
+  height: 100px;  
+  background-color: #ededed; 
+  border: 2px solid blue; 
+  padding: 10px;
+  margin: 10px;
+  border-radius:20%;
+}
+
+.color5{
+  width: 100px; 
+  height: 100px;  
+  background-color: #881600; 
+  border: 2px solid blue; 
+  padding: 10px;
+  margin: 10px;
+  border-radius:20%;
+}
+
+.colors{
+  display: flex;
+  justify-content: space-around; 
+  align-items: center;
+  background: white;
+  color:#c800ff;
+  margin:1em;
+}
+
+h3{
+  margin-top:0.5em;
+}
+h2{
+  text-align:center;
+  margin-top:0.5em;
+}
+.font1{
+  font-family:"Kaisei Opti";
+  margin:1em;
+  
+}
+.font2{
+   font-family:"Petrona";
+  margin:1em;
+}
+
+.wireframes{
+  display: flex;
+  justify-content: space-around; 
+  align-items: center;
+}
+.wireframe{
+  margin:1em;
+}
+
+button{
+  padding:1em;
+  margin:2em;
 }
